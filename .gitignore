@@ -1,0 +1,6 @@
+brut/
+donnees/
+predictions/
+results_colab/
+__pycache__/
+*.pt

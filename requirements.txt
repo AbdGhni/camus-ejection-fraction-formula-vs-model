@@ -1,0 +1,8 @@
+nibabel
+numpy
+scipy
+pillow
+torch
+segmentation-models-pytorch
+huggingface_hub
+matplotlib
